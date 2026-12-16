@@ -1,0 +1,50 @@
+{
+  "vendors": [
+    {
+      "VendorID": 1,
+      "VendorName": "Creative Mobile Technologies, LLC"
+    },
+    {
+      "VendorID": 2,
+      "VendorName": "Curb Mobility, LLC"
+    },
+    {
+      "VendorID": 6,
+      "VendorName": "Myle Technologies Inc"
+    },
+    {
+      "VendorID": 7,
+      "VendorName": "Helix"
+    }
+  ],
+  "rate_codes": [
+    {
+      "RateCodeID": 1,
+      "RateDescription": "Standard rate"
+    },
+    {
+      "RateCodeID": 2,
+      "RateDescription": "JFK"
+    },
+    {
+      "RateCodeID": 3,
+      "RateDescription": "Newark"
+    },
+    {
+      "RateCodeID": 4,
+      "RateDescription": "Nassau or Westchester"
+    },
+    {
+      "RateCodeID": 5,
+      "RateDescription": "Negotiated fare"
+    },
+    {
+      "RateCodeID": 6,
+      "RateDescription": "Group ride"
+    },
+    {
+      "RateCodeID": 99,
+      "RateDescription": "Null/unknown"
+    }
+  ]
+}

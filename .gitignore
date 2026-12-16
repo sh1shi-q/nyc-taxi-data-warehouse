@@ -1,0 +1,6 @@
+*.parquet
+*.bak
+*.pbix
+*.zip
+DW_Staging/
+NYCTrip_DW_backup
